@@ -1,0 +1,14 @@
+# Your personal setup — never commit this.
+# It holds your tracker URL, phone numbers and group chat IDs.
+config.json
+
+# Per-install API token, generated on first run.
+.rtrt_token
+
+# Runtime files
+state.json
+*.log
+
+__pycache__/
+*.py[cod]
+.DS_Store

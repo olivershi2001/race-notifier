@@ -1,0 +1,35 @@
+{
+  "_comment": "Copy this file to config.json and fill it in. config.json is gitignored. Easiest path: run `python3 setup.py` and it writes this for you.",
+
+  "tracker_url": "https://track.rtrt.me/e/YOUR-EVENT-CODE#/tracker/YOURPID/focus",
+
+  "_comment_recipients": "Who gets the updates. kind is 'group_chat' (paste an ID from `python3 messenger.py --list`) or 'phone' (any number/email already reachable in Messages). Add as many as you like.",
+  "recipients": [
+    {
+      "kind": "group_chat",
+      "id": "iMessage;+;chat0000000000000000",
+      "label": "Family group chat"
+    },
+    {
+      "kind": "phone",
+      "id": "+15551234567",
+      "label": "Mom"
+    }
+  ],
+
+  "_comment_safety": "dry_run composes messages and shows them on the dashboard without sending. Leave it true until you've previewed, then run with --live.",
+  "dry_run": true,
+
+  "runner_first_name": "",
+
+  "poll_seconds": 20,
+  "idle_poll_seconds": 60,
+  "dashboard_port": 8770,
+
+  "send_start_message": true,
+  "send_finish_message": true,
+  "include_tracker_link": true,
+
+  "_comment_api": "appid is the public RTRT.me web-tracker app ID; leave as is unless your race uses a different RTRT deployment. The token is generated per-install on first run and stored in .rtrt_token.",
+  "appid": "52139b797871851e0800638e"
+}
